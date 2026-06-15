@@ -1,0 +1,16 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+/.idea/
+*.iml
+app/build/
+.toolchain/
+release/
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+*.p12
+更新说明-v*.md
